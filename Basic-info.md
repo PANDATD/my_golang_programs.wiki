@@ -19,5 +19,5 @@ fmt.Println("Name is: ",input)
 
 } 
 ```
-L### ook at the above Program.<br>
+### Look at the above Program.<br>
 ### this program shows how we can take a user's input in golang.<br>
